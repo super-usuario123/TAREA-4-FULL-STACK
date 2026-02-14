@@ -1,0 +1,17 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin: 0; background: #f4f4f4; display:flex; justify-content:center; padding: 30px; }
+.card { background:white; width: min(900px, 95vw); padding: 20px; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+h1 { margin: 0 0 15px 0; }
+label { display:block; margin-top: 10px; font-size: 14px; }
+input { width:100%; padding: 10px; border:1px solid #ddd; border-radius: 8px; margin-top: 6px; }
+button { border:0; padding: 10px 14px; border-radius: 8px; cursor: pointer; background: #111; color: white; }
+button.secondary { background: #555; }
+button.danger { background: #b00020; }
+.row { display:flex; gap:10px; margin-top: 12px; align-items:center; }
+.row.space { justify-content: space-between; }
+.grid { display:grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+@media (max-width: 720px){ .grid { grid-template-columns: 1fr; } }
+.msg { margin-top: 12px; color: #333; }
+.list { list-style: none; padding: 0; margin-top: 15px; display:flex; flex-direction:column; gap: 10px; }
+.item { display:flex; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid #eee; border-radius: 10px; background: #fafafa; }
+.muted { color:#666; font-size: 13px; margin-top: 2px; }
